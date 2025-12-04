@@ -1,0 +1,6 @@
+st.session_state.edit_id = None
+                st.experimental_rerun()
+=======
+                if cancel_edit:
+                    st.session_state.edit_id = None
+                    st.experimental_rerun()
